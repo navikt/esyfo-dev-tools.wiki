@@ -1,16 +1,12 @@
-Hovedmeny
-
-- [[Hjem|Home]]
-
-### Arkitektur
+## Arkitektur
 
 - [[Oversikt|architecture-overview]]
 
-### Teknologistakk
+## Teknologistakk
 
 - [[Backendteknologier|kotlin-ktor]]
 - [[Frontendtechnologier|frontend-overview]]
 
-### Beste praksis
+## Beste praksis
 
 - [[Pull Request|best-practices-pull-request]]
