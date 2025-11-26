@@ -4,8 +4,8 @@
 
 ## Teknologistakk
 
-- [[Backendteknologier|kotlin-ktor]]
-- [[Frontendtechnologier|frontend-overview]]
+- [[Kotlin & Ktor|kotlin-ktor]]
+- [[Next.Js|nextjs]]
 
 ## Beste praksis
 
