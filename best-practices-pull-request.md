@@ -1,17 +1,22 @@
-# Beste praksis for Pull Requests
+# Best Practices for Pull Requests
 
-Vi bruker [GitHub Flow](https://docs.github.com/en/get-started/using-github/github-flow) som arbeidsmetodikk for endringer.
+We use [GitHub Flow](https://docs.github.com/en/get-started/using-github/github-flow) as our workflow for changes.
 
-## Beskrivelse
+## Description
 
-Alle Pull Requests (PR) skal ha en tydelig beskrivelse som forklarer **hva** som er endret og **hvorfor** endringen er gjort. Dette gjør det enklere for andre å gjennomgå koden.
+All Pull Requests (PR) must have a clear description explaining **what** has changed and **why** the change was made. This makes it easier for others to review the code.
 
-- **Hold PR-ene små:** Forsøk å holde endringene så små og fokuserte som mulig, samtidig som de leverer verdi. Store endringer er vanskeligere å reviewe og øker risikoen for feil.
-- **Semantiske commits:** Vi oppfordrer til bruk av [Conventional Commits](https://www.conventionalcommits.org/) for å skape en ryddig og lesbar historikk.
+- **Keep PRs small:** Try to keep changes as small and focused as possible while still delivering value. Large changes are harder to review and increase the risk of errors.
+- **Semantic commits:** We encourage the use of [Conventional Commits](https://www.conventionalcommits.org/) to create a clean and readable history.
+- **Unit Tests:** We value high test coverage. Unit tests are crucial for maintaining code quality and preventing regressions.
 
-## Sjekkliste før merge
+## Merge Strategy
 
-- [ ] Koden bygger
-- [ ] Koden er forståelig
-- [ ] Tester er oppdatert/lagt til
-- [ ] Ingen linting-feil
+We use **Squash & Merge** to keep the main branch history clean and linear.
+
+## Checklist before merge
+
+- [ ] All code checks are green (lint, build, tests)
+- [ ] Code is readable and purpose is clear
+- [ ] No secrets are checked in
+- [ ] Tests are updated/added (Unit tests are highly encouraged!)

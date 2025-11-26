@@ -1,5 +1,5 @@
-# Velkommen til esyfo-dev-tools wiki!
+# Welcome to the esyfo-dev-tools wiki!
 
-Her finner du dokumentasjon for utvikling og drift av prosjektet.
+Here you will find documentation for development and operation of our apps.
 
-På høyere side finner du submeny.
+On the right side you will find the sidebar menu.

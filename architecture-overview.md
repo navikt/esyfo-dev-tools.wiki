@@ -1,3 +1,3 @@
-# Arkitektur
+# Architecture
 
-Her beskrives arkitekturen for prosjektet.
+This section describes the architecture of the project.

@@ -1,12 +1,12 @@
-## Arkitektur
+## Architecture
 
-- [[Oversikt|architecture-overview]]
+- [[Overview|architecture-overview]]
 
-## Teknologistakk
+## Tech Stack
 
 - [[Kotlin & Ktor|kotlin-ktor]]
-- [[Next.Js|nextjs]]
+- [[Next.js|nextjs]]
 
-## Beste praksis
+## Best Practices
 
 - [[Pull Request|best-practices-pull-request]]
