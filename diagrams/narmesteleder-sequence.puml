@@ -1,0 +1,31 @@
+@startuml
+!include <cloudinsight/kafka>
+!include <cloudinsight/postgresql>
+!theme cerulean
+
+skinparam defaultTextAlignment center
+skinparam backgroundColor white
+
+participant "LPS" as lps
+participant "narmesteleder-api" as api
+Database "<$postgresql>" as db
+queue "<$kafka>esfo-narmesteleder\n(new Kafka topic)" as TopicEsyfoNarmesteleder
+queue "<$kafka>esfo-narmesteleder-leesah\n(new Kafka leesah topic)" as TopicEsyfoNarmestelederleesah
+participant syfonlaltinn
+queue "<$kafka>syfo-narmesteleder\n(Kafka topic)" as TopicSyfoNarmesteleder
+syfonlaltinn -> TopicSyfoNarmesteleder : Publish NL relation fetches from Altinn2
+participant narmesteleder
+participant "nl-replublisher" as republisher
+queue "<$kafka>syfo-narmesteleder-leessah\n(Kafka topic)" as TopicSyfoNarmestelederLeesah
+
+narmesteleder -> TopicSyfoNarmesteleder : Publish relation to topic
+narmesteleder -> TopicSyfoNarmesteleder : Consume relation from topic
+narmesteleder -> TopicSyfoNarmestelederLeesah : Publish relation to leesah topic
+lps -> api: POST NL relation
+api -> TopicSyfoNarmesteleder : Publish received NL relation
+republisher -> TopicSyfoNarmestelederLeesah : Consume messages
+republisher -> TopicEsyfoNarmesteleder : Publish formatted messages
+api -> TopicEsyfoNarmesteleder : Consume messages to build state
+api -> db : Write state
+api -> TopicEsyfoNarmestelederleesah : Publish relation to leesah topic
+@enduml

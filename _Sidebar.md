@@ -1,6 +1,6 @@
 ## Architecture
 
-- [[Overview|architecture-overview]]
+- [[Nærmeste leder|narmesteleder]]
 
 ## Tech Stack
 
