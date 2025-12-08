@@ -1,17 +1,17 @@
-# Welcome to the eSYFO wiki!
+# Velkommen til eSYFO-wikien!
 
-Here you will find documentation for development and operation of our apps.
+Her finner du dokumentasjon for utvikling og drift av appene våre.
 
-On the right side you will find the sidebar menu.
+På høyre side finner du menyen i sidepanelet.
 
-## Daily Tools & Platforms
+## Daglige verktøy og plattformer
 
-[Google cloud console - eSYFO](https://console.nav.cloud.nais.io/team/team-esyfo)
+[Google Cloud Console - eSYFO](https://console.nav.cloud.nais.io/team/team-esyfo)
 
-[Bauta routines in Slack](https://nav-it.slack.com/docs/T5LNAMWNA/F05QS0SG09F)
+[Bauta-rutiner i Slack](https://nav-it.slack.com/docs/T5LNAMWNA/F05QS0SG09F)
 
-[Grafana Dashboard eSYFO](https://grafana.nav.cloud.nais.io/d/eeivq822edhj4c/esyfo3a-error-summary?orgId=1&from=now-1h&to=now&timezone=browser&var-env=PD969E40991D5C4A8&var-selectedService=All&refresh=auto)
+[Grafana-dashboard eSYFO](https://grafana.nav.cloud.nais.io/d/eeivq822edhj4c/esyfo3a-error-summary?orgId=1&from=now-1h&to=now&timezone=browser&var-env=PD969E40991D5C4A8&var-selectedService=All&refresh=auto)
 
-[GitHub repos team eSYFO with admin or write access](https://github.com/orgs/navikt/teams/team-esyfo/repositories)
+[GitHub-repoer for team eSYFO med admin- eller skrive­tilgang](https://github.com/orgs/navikt/teams/team-esyfo/repositories)
 
 [Trello](https://trello.com/b/TH0pSLG0/esyfo)

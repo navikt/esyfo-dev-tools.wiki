@@ -1,5 +1,5 @@
 # Next.js
 
-In team eSYFO we use [Next.js](https://nextjs.org/) as the React framework for developing web applications. The exception is microfrontends, which are built with [Astro](https://astro.build/).
+I team eSYFO bruker vi [Next.js](https://nextjs.org/) som React-rammeverk for å utvikle webapplikasjoner. Unntaket er microfrontends, som bygges med [Astro](https://astro.build/).
 
-🚀 [Build and run locally](nextjs-build-run)
+🚀 [Bygg og kjør lokalt](nextjs-build-run)

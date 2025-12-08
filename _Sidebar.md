@@ -1,12 +1,12 @@
-## Architecture
+## Arkitektur
 
 - [[Nærmeste leder|narmesteleder]]
 
-## Tech Stack
+## Teknologivalg
 
 - [[Kotlin & Ktor|kotlin-ktor]]
 - [[Next.js|nextjs]]
 
-## Best Practices
+## Beste praksis
 
 - [[Pull Request|best-practices-pull-request]]

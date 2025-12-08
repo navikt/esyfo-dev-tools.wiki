@@ -1,23 +1,23 @@
 # Nærmeste leder
 
-Suggestion for how we build our own new master source for narmesteleder relations
-We want to:
+Forslag til hvordan vi bygger vår egen nye masterkilde for nærmeste-leder-relasjoner.
+Vi ønsker å:
 
-- Receive new relations registered using the original methods (Altinn, sykemelding, endpoint in team-sykemelding narmesteleder application)
-- Accept relations from frontends or LPS to our own app, and feed those back to the current system.
-- Be able to sever link to current system once all dependants have transitioned to the new.
+- Motta nye relasjoner som registreres gjennom de eksisterende metodene (Altinn, sykemelding, endepunktet i team-sykemelding sin narmesteleder-applikasjon)
+- Ta imot relasjoner fra frontender eller LPS i vår egen app og sende dem tilbake til dagens system.
+- Kunne kutte koblingen til dagens system når alle avhengigheter er over på det nye.
 
 ![Narmesteleder Uml diagram](images/narmesteleder-sequence.png)
 
-## Work with diagram made with PlantUml
+## Jobb med diagram laget i PlantUML
 
 [Source file to diagram](diagrams/narmesteleder-sequence.puml)
 
-We use [PlantUml](https://plantuml.com) to define a diagram through code.
-To work with plantUml and get quick previews, it is recommended to install a plugin for your editor of choice.
-There are plugins for Intellij and VS Code available at least.
+Vi bruker [PlantUML](https://plantuml.com) til å beskrive diagrammet som kode.
+For å jobbe med PlantUML og få raske forhåndsvisninger anbefales det å installere et plugin i favoritteditoren din.
+Det finnes i hvert fall plugins for IntelliJ og VS Code.
 
-In order to generate an image for the diagram specified in the .puml file, run the command
+For å generere et bilde av diagrammet som er definert i .puml-filen, kjør kommandoen
 
 ```bash
  docker run --rm \
