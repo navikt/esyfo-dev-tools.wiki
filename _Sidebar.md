@@ -10,3 +10,6 @@
 ## Beste praksis
 
 - [[Pull Request|best-practices-pull-request]]
+
+## Team repositories
+- [[Repositories|team-repositories]]
