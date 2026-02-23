@@ -11,5 +11,5 @@
 
 - [[Pull Request|best-practices-pull-request]]
 
-## Team repositories
-- [[Repositories|team-repositories]]
+## Esyfo repositories
+- [[Repositories|esyfo-repositories]]
